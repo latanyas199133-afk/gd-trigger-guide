@@ -6,7 +6,7 @@ The first version covers Color, Move, Pulse, Alpha, Toggle, Spawn, Rotate, Follo
 
 ## Install
 
-Download the Android64 `.geode` file from the latest successful **Build Android64 Geode mod** workflow run, then install it with Geode. Do not rename a source ZIP to `.geode`.
+Download the Android64 `.geode` file from the repository's **Releases** page, then install it with Geode. Do not rename a source ZIP to `.geode`.
 
 ## Build
 
