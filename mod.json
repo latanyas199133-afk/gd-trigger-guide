@@ -1,0 +1,12 @@
+{
+  "geode": "5.11.2",
+  "gd": {
+    "android": "2.2081"
+  },
+  "version": "v0.1.0",
+  "id": "latanyas199133-afk.trigger-guide",
+  "name": "Trigger Guide",
+  "developer": "latanyas199133-afk",
+  "description": "In-editor explanations for common Geometry Dash trigger settings.",
+  "repository": "https://github.com/latanyas199133-afk/gd-trigger-guide"
+}
